@@ -1,0 +1,12 @@
+C:\Users\Kseniya\OneDrive\Рабочий стол\OrderProcessor_Legacy\OrderProcessor.Core\bin\Debug\net9.0\OrderProcessor.Core.deps.json
+C:\Users\Kseniya\OneDrive\Рабочий стол\OrderProcessor_Legacy\OrderProcessor.Core\bin\Debug\net9.0\OrderProcessor.Core.dll
+C:\Users\Kseniya\OneDrive\Рабочий стол\OrderProcessor_Legacy\OrderProcessor.Core\bin\Debug\net9.0\OrderProcessor.Core.pdb
+C:\Users\Kseniya\OneDrive\Рабочий стол\OrderProcessor_Legacy\OrderProcessor.Core\obj\Debug\net9.0\OrderProcessor.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kseniya\OneDrive\Рабочий стол\OrderProcessor_Legacy\OrderProcessor.Core\obj\Debug\net9.0\OrderProcessor.Core.AssemblyInfoInputs.cache
+C:\Users\Kseniya\OneDrive\Рабочий стол\OrderProcessor_Legacy\OrderProcessor.Core\obj\Debug\net9.0\OrderProcessor.Core.AssemblyInfo.cs
+C:\Users\Kseniya\OneDrive\Рабочий стол\OrderProcessor_Legacy\OrderProcessor.Core\obj\Debug\net9.0\OrderProcessor.Core.csproj.CoreCompileInputs.cache
+C:\Users\Kseniya\OneDrive\Рабочий стол\OrderProcessor_Legacy\OrderProcessor.Core\obj\Debug\net9.0\OrderProcessor.Core.sourcelink.json
+C:\Users\Kseniya\OneDrive\Рабочий стол\OrderProcessor_Legacy\OrderProcessor.Core\obj\Debug\net9.0\OrderProcessor.Core.dll
+C:\Users\Kseniya\OneDrive\Рабочий стол\OrderProcessor_Legacy\OrderProcessor.Core\obj\Debug\net9.0\refint\OrderProcessor.Core.dll
+C:\Users\Kseniya\OneDrive\Рабочий стол\OrderProcessor_Legacy\OrderProcessor.Core\obj\Debug\net9.0\OrderProcessor.Core.pdb
+C:\Users\Kseniya\OneDrive\Рабочий стол\OrderProcessor_Legacy\OrderProcessor.Core\obj\Debug\net9.0\ref\OrderProcessor.Core.dll
